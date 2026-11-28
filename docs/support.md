@@ -1,11 +1,15 @@
+---
+title: الدعم
+---
+
 <div dir="rtl">
 
 # الدعم
 
 ## قبل ما تسأل
 
-- شوف صفحة المشروع في [docs](index.md) — فيها المزايا والحالة.
-- شوف [الأسئلة الشائعة](../FAQ.md).
+- شوف صفحة المشروع في [docs](index.html) — فيها المزايا والحالة.
+- شوف [الأسئلة الشائعة](https://github.com/yousef-elsabai/The-Future-of-Advanced-Technology/blob/main/FAQ.md).
 
 ## إزاي تبلّغ عن مشكلة
 
