@@ -9,16 +9,18 @@
 
 ## عن القناة
 
-مستقبل التكنولوجيا المتقدمة قناة عربية على تيليجرام تتابع الأدوات والتطبيقات والتقنيات الجديدة، وتعرض مشاريع نصنعها بأنفسنا: تطبيقات أندرويد عربية، أدوات لقارئ الشاشة Jieshuo، ومواقع خفيفة. هذا المستودع يجمع ما تعرضه القناة ويوثّقه: وصف كل مشروع، مزاياه، وحالته الحالية.
+«مستقبل التكنولوجيا المتقدمة» قناة متخصصة في نشر أحدث وأفضل التطبيقات والبرامج الحصرية، والأخبار التقنية لحظة حدوثها، وأحدث أخبار الذكاء الاصطناعي وتطوراته، والأمن السيبراني وأمن المعلومات، وبناء التطبيقات والبرامج والألعاب المتوافقة مع قارئ الشاشة للمكفوفين، وبناء الإضافات والأدوات لقارئ الشاشة Jieshuo. برعاية الأستاذ يوسف السباعي.
 
 رابط القناة: [@advanced_technology_future970](https://t.me/advanced_technology_future970)
 
 ## ما تعرضه القناة
 
-- أخبار وتحديثات عن أدوات وتطبيقات وتقنيات جديدة.
-- تطبيقات وأدوات نجربها ونشرحها باختصار.
-- مشاريع من صنعنا، وتحديثاتها.
-- شروحات قصيرة وملاحظات عملية.
+- أحدث التطبيقات والبرامج الحصرية.
+- الأخبار التقنية لحظة حدوثها.
+- أحدث أخبار الذكاء الاصطناعي وتطوراته.
+- الأمن السيبراني وأمن المعلومات.
+- تطبيقات وبرامج وألعاب متوافقة مع قارئ الشاشة للمكفوفين.
+- إضافات وأدوات لقارئ الشاشة Jieshuo.
 
 ## المشاريع
 
@@ -51,7 +53,7 @@
 
 ## English
 
-**The Future of Advanced Technology** is an Arabic Telegram channel covering new tools, apps and technology, and showing the projects built for it: Arabic Android apps, Jieshuo screen-reader add-ons, and light websites. This repo documents what the channel presents.
+**The Future of Advanced Technology** is an Arabic Telegram channel publishing the newest and best exclusive apps and programs, breaking tech news, the latest AI news and developments, cybersecurity and information security, apps, programs and games built for screen readers and blind users, and add-ons and tools for the Jieshuo screen reader. Sponsored by Mr. Yousef Elsabai. This repo documents what the channel presents.
 
 - Channel: [@advanced_technology_future970](https://t.me/advanced_technology_future970)
 - Docs: [docs/](docs/) · License: MIT
