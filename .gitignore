@@ -1,0 +1,15 @@
+# build output
+*.apk
+*.aab
+*.zip
+build/
+out/
+
+# editors
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
