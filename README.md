@@ -1,5 +1,7 @@
 <div dir="rtl">
 
+<p align="center"><img src="assets/logo.jpg" alt="شعار قناة مستقبل التكنولوجيا المتقدمة" width="180"></p>
+
 # مستقبل التكنولوجيا المتقدمة · The Future of Advanced Technology
 
 **قناة عربية على تيليجرام، وبيتها على GitHub: مشاريعنا، أدواتنا، ومستنداتها.**
