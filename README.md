@@ -12,7 +12,7 @@
 
 مستقبل التكنولوجيا المتقدمة قناة عربية تتابع أدوات وتطبيقات وتقنيات جديدة، ومعاها هنا مستودع يجمع المشاريع التي نصنعها بأنفسنا: تطبيقات أندرويد عربية، أدوات لقارئ الشاشة Jieshuo، ومواقع خفيفة. كل مشروع هنا موثّق: فكرته، مزاياه، وحالته الحالية.
 
-القناة والشركة التي تقف خلفها هي **صدى تك ميديا**، التي يديرها يوسف السباعي وعبد الهادي محمود، وتقدّم تطبيقات أندرويد و iOS من الصفر، وأدوات قارئ الشاشة، ومواقع HTML، ومونتاج الفيديو وهندسة الصوت، بتسليم سريع. مواعيد العمل من 10:00 صباحاً حتى 10:00 مساءً بتوقيت القاهرة.
+القناة والشركة التي تقف خلفها هي **صدى تك ميديا**، التي يديرها يوسف السباعي وعبد الهادي محمود، وتقدّم تطبيقات أندرويد و iOS من الصفر، وأدوات قارئ الشاشة، ومواقع HTML، ومونتاج الفيديو وهندسة الصوت، بتسليم سريع.
 
 ## المشاريع
 
@@ -45,7 +45,7 @@
 
 ## English
 
-**The Future of Advanced Technology** is Yousef Elsabai's Arabic tech channel; this repo is its home on GitHub for the projects we build: Arabic Android apps, Jieshuo screen-reader add-ons, and light websites. The studio behind it is **Sada Tech & Media**, building Android/iOS apps, accessibility tools, HTML sites, and video/audio production. Arabic-first, accessibility-first, fast delivery. Working hours 10:00–22:00 Cairo time.
+**The Future of Advanced Technology** is Yousef Elsabai's Arabic tech channel; this repo is its home on GitHub for the projects we build: Arabic Android apps, Jieshuo screen-reader add-ons, and light websites. The studio behind it is **Sada Tech & Media**, building Android/iOS apps, accessibility tools, HTML sites, and video/audio production. Arabic-first, accessibility-first, fast delivery.
 
 - Channel: [@advanced_technology_future970](https://t.me/advanced_technology_future970) · Orders: [@Sada_Tech_Media](https://t.me/Sada_Tech_Media)
 - Docs: [docs/](docs/) · License: MIT

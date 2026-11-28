@@ -21,6 +21,4 @@ title: الدعم
 - القناة: [@advanced_technology_future970](https://t.me/advanced_technology_future970)
 - المشاكل: Issues في المستودع
 
-مواعيد الرد: من 10:00 صباحاً حتى 10:00 مساءً بتوقيت القاهرة.
-
 </div>
