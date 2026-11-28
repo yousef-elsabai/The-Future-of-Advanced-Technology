@@ -29,6 +29,6 @@ title: Audio Video Editor Pro
 
 ## الحصول عليه
 
-الطلبات والتفعيل على تيليجرام: [@Sada_Tech_Media](https://t.me/Sada_Tech_Media)
+التفعيل والاستفسارات على القناة: [@advanced_technology_future970](https://t.me/advanced_technology_future970)
 
 </div>

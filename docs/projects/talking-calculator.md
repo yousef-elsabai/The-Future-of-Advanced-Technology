@@ -23,6 +23,6 @@ title: الآلة الحاسبة الناطقة
 
 ## الحصول عليه
 
-تيليجرام: [@Sada_Tech_Media](https://t.me/Sada_Tech_Media)
+القناة على تيليجرام: [@advanced_technology_future970](https://t.me/advanced_technology_future970)
 
 </div>

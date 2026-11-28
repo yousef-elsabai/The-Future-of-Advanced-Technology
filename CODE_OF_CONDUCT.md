@@ -8,6 +8,6 @@
 - ممنوع نشر بيانات شخصية لأي حد بدون إذنه.
 - المخالفة تؤدي لتحذير، وبعدها حظر من المشاركة في المستودع.
 
-للتواصل بشأن مخالفة: [@Sada_Tech_Media](https://t.me/Sada_Tech_Media)
+للتواصل بشأن مخالفة: [@advanced_technology_future970](https://t.me/advanced_technology_future970)
 
 </div>
