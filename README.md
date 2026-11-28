@@ -29,9 +29,13 @@
 | المشروع | الوصف | الحالة |
 | --- | --- | --- |
 | [Audio Video Editor Pro](docs/projects/audio-video-editor-pro.md) | تطبيق مونتاج صوت وفيديو عربي للأندرويد، أداة منفصلة لكل مهمة، ومصمّم ليعمل مع قارئ الشاشة | يعمل ويُحدَّث |
-| [الآلة الحاسبة الناطقة](docs/projects/talking-calculator.md) | آلة حاسبة عربية تنطق الأرقام والنتائج لذوي الإعاقة البصرية وضعاف البصر | الإصدار 2.0 |
+| [الآلة الحاسبة الناطقة](docs/projects/talking-calculator.md) | آلة حاسبة عربية تنطق الأرقام والنتائج لذوي الإعاقة البصرية وضعاف البصر | [الإصدار 2.0](https://github.com/yousef-elsabai/The-Future-of-Advanced-Technology/releases/tag/v2.0) |
 | [مسار](docs/projects/masaar.md) | تطبيق ملاحة داخلية للمكفوفين، بديل عربي لتطبيقات الملاحة البصرية | قيد التطوير |
 | [أدوات Jieshuo](docs/projects/jieshuo-tools.md) | إضافات تسهّل استخدام الهاتف على مستخدمي قارئ الشاشة | مستمرة |
+
+## الإصدارات
+
+- [الآلة الحاسبة الناطقة — الإصدار 2.0](https://github.com/yousef-elsabai/The-Future-of-Advanced-Technology/releases/tag/v2.0) — صفحة الإصدار على GitHub، ومعها ملف التثبيت: [talking-calculator-v2.0.apk](https://github.com/yousef-elsabai/The-Future-of-Advanced-Technology/releases/download/v2.0/talking-calculator-v2.0.apk).
 
 ## المستندات
 
