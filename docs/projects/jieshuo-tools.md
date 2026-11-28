@@ -2,7 +2,7 @@
 title: أدوات Jieshuo
 ---
 
-<div dir="rtl">
+<div dir="rtl" markdown="1">
 
 # أدوات Jieshuo
 

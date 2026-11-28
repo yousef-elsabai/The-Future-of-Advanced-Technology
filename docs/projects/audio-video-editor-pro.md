@@ -2,7 +2,7 @@
 title: Audio Video Editor Pro
 ---
 
-<div dir="rtl">
+<div dir="rtl" markdown="1">
 
 # Audio Video Editor Pro
 

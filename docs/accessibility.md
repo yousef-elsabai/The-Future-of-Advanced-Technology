@@ -2,7 +2,7 @@
 title: إمكانية الوصول
 ---
 
-<div dir="rtl">
+<div dir="rtl" markdown="1">
 
 # إمكانية الوصول
 

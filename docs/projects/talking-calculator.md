@@ -2,7 +2,7 @@
 title: الآلة الحاسبة الناطقة
 ---
 
-<div dir="rtl">
+<div dir="rtl" markdown="1">
 
 # الآلة الحاسبة الناطقة
 

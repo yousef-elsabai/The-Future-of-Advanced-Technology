@@ -2,7 +2,7 @@
 title: مسار
 ---
 
-<div dir="rtl">
+<div dir="rtl" markdown="1">
 
 # مسار
 

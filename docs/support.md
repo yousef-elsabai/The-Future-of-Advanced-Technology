@@ -2,7 +2,7 @@
 title: الدعم
 ---
 
-<div dir="rtl">
+<div dir="rtl" markdown="1">
 
 # الدعم
 
